@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "zavrsni-kicadlib") (type "KiCad") (uri "${KIPRJMOD}/zavrsni-kicadlib.pretty") (options "") (descr ""))
+)
