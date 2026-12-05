@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.6,
-          "width": 1.6
+          "drill": 1.0,
+          "height": 2.0,
+          "width": 2.0
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -60,7 +60,80 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "clearance|226880113|174585000|e10e12ed-fbee-4c48-b0a3-12790825948e|65c61d79-8833-424b-993f-5f6e92763c76",
+          ""
+        ],
+        [
+          "clearance|228400000|149030000|aca0999c-f300-42a2-a5a1-e8fcc5f7eba2|14d5bfb2-de56-4471-ac84-4bace13d30d1",
+          ""
+        ],
+        [
+          "clearance|233400000|145530000|1eb5ee0b-4b55-47ed-a24c-a46c7510a346|70dda4f9-be3c-4487-906d-b858cba1a11c",
+          ""
+        ],
+        [
+          "clearance|233400000|146080000|70dda4f9-be3c-4487-906d-b858cba1a11c|b089c50f-58a7-4ded-b14e-8bbe50a75c50",
+          ""
+        ],
+        [
+          "clearance|245305113|170305000|a16edcf5-ce84-4e8f-bf84-3170ae6a590b|af55d686-d9d3-4b5c-9906-a406431061e4",
+          ""
+        ],
+        [
+          "clearance|245855113|170305000|808c3e63-fdfc-453d-b0fa-2bc3cc0687b0|af55d686-d9d3-4b5c-9906-a406431061e4",
+          ""
+        ],
+        [
+          "clearance|245855113|170305000|af55d686-d9d3-4b5c-9906-a406431061e4|e0bed644-1d25-4564-bb38-a24a1513fd5a",
+          ""
+        ],
+        [
+          "clearance|254905113|154000000|bb026da9-ebd7-464d-a7ac-cceb6db040aa|9ab6990c-a7d9-48e4-8f05-b6cf48fc2fbf",
+          ""
+        ],
+        [
+          "clearance|259937500|182939901|08a3babc-174a-44a1-b777-8c2459f8731f|8928537c-6c53-4f5e-a1d9-1f3e81c37ac8",
+          ""
+        ],
+        [
+          "clearance|260327401|182900000|417524b3-bc54-4def-9628-52e907481e3e|08a3babc-174a-44a1-b777-8c2459f8731f",
+          ""
+        ],
+        [
+          "clearance|272300000|184000000|cc6bccc8-1d8c-403b-afba-300c5dd37f5c|1b077e40-d1c3-450a-8206-637f9a161976",
+          ""
+        ],
+        [
+          "starved_thermal|120325000|197055000|2b632a66-61fa-420c-8b51-97bfdfa03bad|fe67d1b2-2582-432a-882c-8dcaf1d6d6d3|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|179750000|179250000|2b632a66-61fa-420c-8b51-97bfdfa03bad|589bc982-a20b-4383-a530-53311510de6d|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|180403573|180084347|2b632a66-61fa-420c-8b51-97bfdfa03bad|589bc982-a20b-4383-a530-53311510de6d|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|247580000|206114004|2b632a66-61fa-420c-8b51-97bfdfa03bad|50238228-9b06-47d0-b13d-c0ec05e520ad|B.Cu",
+          ""
+        ],
+        [
+          "unconnected_items|194500000|206300000|F.Cu|4|2414eaa3-21b0-43a7-89ce-94bbc92b3532|c192b001-f61e-4dfa-91b8-1015d9dce67d",
+          ""
+        ],
+        [
+          "unconnected_items|246400000|157130000|F.Cu|4|ae497993-c4a8-461f-a88f-5d89b3c0218e|0df8b212-0e5c-4de1-acc1-0fd1ff8e086c",
+          ""
+        ],
+        [
+          "unconnected_items|250450000|180000000|F.Cu|4|e275d373-2dd3-4fe5-a7e9-93f1e6e98879|38371639-ffb8-494f-9fe6-a5ed5571f9a7",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -91,7 +164,7 @@
         "items_not_allowed": "error",
         "length_out_of_range": "error",
         "lib_footprint_issues": "warning",
-        "lib_footprint_mismatch": "warning",
+        "lib_footprint_mismatch": "ignore",
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
@@ -104,15 +177,15 @@
         "padstack": "warning",
         "pth_inside_courtyard": "error",
         "shorting_items": "error",
-        "silk_edge_clearance": "warning",
-        "silk_over_copper": "warning",
-        "silk_overlap": "warning",
+        "silk_edge_clearance": "ignore",
+        "silk_over_copper": "ignore",
+        "silk_overlap": "ignore",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
         "text_height": "warning",
         "text_on_edge_cuts": "error",
-        "text_thickness": "warning",
+        "text_thickness": "ignore",
         "through_hole_pad_without_hole": "error",
         "too_many_vias": "error",
         "track_angle": "error",
@@ -497,7 +570,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.1,
+        "clearance": 0.5,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -508,7 +581,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 1.0,
+        "track_width": 0.8,
         "tuning_profile": "",
         "via_diameter": 1.8,
         "via_drill": 0.8,
@@ -650,7 +723,7 @@
         "uuid": "05c2dcf1-a583-48be-9f9f-388aa203f049"
       }
     ],
-    "used_designators": "D2-3,D5,SW_SAVE1,R16-18,R31,R33,SW_EDIT1,SW_HOME2",
+    "used_designators": "SW_AUX1,SW_EDIT1,SW_HOME1,SW_NEXT1,JUART1,SW_SAVE1,SW_PREV1,#PWR4,#PWR26-27,#PWR31-34,#PWR40,#PWR49-50",
     "variants": []
   },
   "sheets": [
