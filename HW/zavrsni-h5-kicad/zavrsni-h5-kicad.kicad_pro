@@ -82,14 +82,6 @@
           ""
         ],
         [
-          "clearance|245855113|170305000|808c3e63-fdfc-453d-b0fa-2bc3cc0687b0|af55d686-d9d3-4b5c-9906-a406431061e4",
-          ""
-        ],
-        [
-          "clearance|245855113|170305000|af55d686-d9d3-4b5c-9906-a406431061e4|e0bed644-1d25-4564-bb38-a24a1513fd5a",
-          ""
-        ],
-        [
           "clearance|254905113|154000000|bb026da9-ebd7-464d-a7ac-cceb6db040aa|9ab6990c-a7d9-48e4-8f05-b6cf48fc2fbf",
           ""
         ],
@@ -127,10 +119,6 @@
         ],
         [
           "unconnected_items|246400000|157130000|F.Cu|4|ae497993-c4a8-461f-a88f-5d89b3c0218e|0df8b212-0e5c-4de1-acc1-0fd1ff8e086c",
-          ""
-        ],
-        [
-          "unconnected_items|250450000|180000000|F.Cu|4|e275d373-2dd3-4fe5-a7e9-93f1e6e98879|38371639-ffb8-494f-9fe6-a5ed5571f9a7",
           ""
         ]
       ],
@@ -723,7 +711,7 @@
         "uuid": "05c2dcf1-a583-48be-9f9f-388aa203f049"
       }
     ],
-    "used_designators": "SW_AUX1,SW_EDIT1,SW_HOME1,SW_NEXT1,JUART1,SW_SAVE1,SW_PREV1,#PWR4,#PWR26-27,#PWR31-34,#PWR40,#PWR49-50",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
