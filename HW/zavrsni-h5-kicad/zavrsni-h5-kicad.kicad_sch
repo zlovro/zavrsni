@@ -11494,7 +11494,7 @@
 				)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "910k"
 			(at 327.025 112.395 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15457,7 +15457,7 @@
 				)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "910k"
 			(at 261.62 109.855 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20241,7 +20241,7 @@
 		(dnp no)
 		(uuid "ceed2a98-798b-4810-92fa-6680e2db3edd")
 		(property "Reference" "R25"
-			(at 327.025 96.52 0)
+			(at 326.898 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20250,7 +20250,7 @@
 				)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "910k"
 			(at 327.025 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21842,7 +21842,7 @@
 				)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "910k"
 			(at 261.62 97.155 0)
 			(show_name no)
 			(do_not_autoplace no)
